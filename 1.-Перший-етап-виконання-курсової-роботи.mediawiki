@@ -83,5 +83,7 @@
 * SeasonTotalsPostSeason;
 * SeasonTotalsRegularSeason.
 
+Додатково використання SportRadar Nba v5 API, де також можна отримати інформацію про травми та статистику гравців. Посилання: https://developer.sportradar.com/docs/read/basketball/NBA_v5
+
 ===Використання API за допомогою програмної оболонки===
 В робочому репозиторії міститься файл з назвою example_with_api.py в якому розміщено приклад роботи з API.
